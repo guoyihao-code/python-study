@@ -45,12 +45,13 @@ def pick_word(words,counts,n):
             light.append((c,e))
     random.shuffle(heavy)
     random.shuffle(light)
-    return heavy[:3]+light[:2]
+    return heavy[:3]+light[:n-3]
 
 def main():
     words=word_list(path1)
     counts=count_word(path2)
-    test=pick_word(words,counts,5)
+    n=int(input("请输入你要听写的词数"))
+    test=pick_word(words,counts,n)
     print(f"词库 {len(words)} 个词，历史错词 {len(counts)} 个\n")
     right=0
     for c ,e in test:
