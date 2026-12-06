@@ -1,0 +1,74 @@
+[
+  {
+    "id": "B001",
+    "title": "三体",
+    "author": "刘慈欣",
+    "available": 5
+  },
+  {
+    "id": "B002",
+    "title": "活着",
+    "author": "余华",
+    "available": 4
+  },
+  {
+    "id": "B003",
+    "title": "百年孤独",
+    "author": "加西亚·马尔克斯",
+    "available": 3
+  },
+  {
+    "id": "B004",
+    "title": "红楼梦",
+    "author": "曹雪芹",
+    "available": 2
+  },
+  {
+    "id": "B005",
+    "title": "平凡的世界",
+    "author": "路遥",
+    "available": 4
+  },
+  {
+    "id": "B006",
+    "title": "围城",
+    "author": "钱钟书",
+    "available": 3
+  },
+  {
+    "id": "B007",
+    "title": "小王子",
+    "author": "圣埃克苏佩里",
+    "available": 6
+  },
+  {
+    "id": "B008",
+    "title": "人类简史",
+    "author": "尤瓦尔·赫拉利",
+    "available": 3
+  },
+  {
+    "id": "B009",
+    "title": "白夜行",
+    "author": "东野圭吾",
+    "available": 4
+  },
+  {
+    "id": "B010",
+    "title": "明朝那些事儿",
+    "author": "当年明月",
+    "available": 2
+  },
+  {
+    "id": "B011",
+    "title": "高等数学（上册）",
+    "author": "同济大学数学系",
+    "available": 8
+  },
+  {
+    "id": "B012",
+    "title": "Python编程：从入门到实践",
+    "author": "埃里克·马瑟斯",
+    "available": 5
+  }
+]
