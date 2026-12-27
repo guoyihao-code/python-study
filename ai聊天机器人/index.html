@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <title>大肥鱼 · 聊天助手</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- 顶栏 -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-avatar" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M39 32c0 8-6.5 14-15 14-8.8 0-16-6.3-16-14s7.2-14 16-14c8.5 0 15 6 15 14Z" fill="currentColor"/>
+            <path d="M37.5 32 55 19.5c1.4-1 3.2 0 3.2 1.7v21.6c0 1.7-1.8 2.7-3.2 1.7L37.5 32Z" fill="currentColor"/>
+            <circle cx="16" cy="28.5" r="2.8" fill="#087a72"/>
+            <path d="M17 41c3 2 7 3 11 2.5" stroke="#087a72" stroke-width="2.2" stroke-linecap="round" opacity=".45"/>
+            <circle cx="7" cy="19" r="2.4" fill="currentColor" opacity=".55"/>
+            <circle cx="10.5" cy="12" r="1.4" fill="currentColor" opacity=".4"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>大肥鱼</h1>
+          <p>在听呢，慢慢说</p>
+        </div>
+      </div>
+
+      <button id="new-chat-btn" class="ghost-btn" type="button" title="清空当前对话">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.6"/>
+          <path d="M20 4v5h-5"/>
+          <path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.4"/>
+          <path d="M4 20v-5h5"/>
+        </svg>
+        新对话
+      </button>
+    </header>
+
+    <!-- 聊天区域：欢迎页 + 之后由 script.js 动态插入的消息 -->
+    <main id="chat" class="chat" aria-live="polite">
+      <section id="welcome" class="welcome">
+        <div class="welcome-fish" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M39 32c0 8-6.5 14-15 14-8.8 0-16-6.3-16-14s7.2-14 16-14c8.5 0 15 6 15 14Z" fill="currentColor"/>
+            <path d="M37.5 32 55 19.5c1.4-1 3.2 0 3.2 1.7v21.6c0 1.7-1.8 2.7-3.2 1.7L37.5 32Z" fill="currentColor"/>
+            <circle cx="16" cy="28.5" r="2.8" fill="#087a72"/>
+            <path d="M17 41c3 2 7 3 11 2.5" stroke="#087a72" stroke-width="2.2" stroke-linecap="round" opacity=".45"/>
+            <circle cx="7" cy="19" r="2.4" fill="currentColor" opacity=".55"/>
+            <circle cx="10.5" cy="12" r="1.4" fill="currentColor" opacity=".4"/>
+          </svg>
+        </div>
+        <h2>嗨，我是大肥鱼</h2>
+        <p>今天过得怎么样？开心的、委屈的、乱七八糟的，都可以倒给我。</p>
+        <div class="suggestions" aria-label="试试这样聊">
+          <button class="suggestion" type="button" data-prompt="我想做一个和智能体有关的项目，该从哪里开始？">做智能体，从哪开始？</button>
+          <button class="suggestion" type="button" data-prompt="帮我看一段代码，告诉我哪里写错了。">帮我看一段代码</button>
+          <button class="suggestion" type="button" data-prompt="今天有点累，想随便聊聊。">随便聊聊</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- 输入区 -->
+    <footer class="composer">
+      <form id="chat-form" class="composer-form">
+        <label class="sr-only" for="message-input">输入消息</label>
+        <textarea id="message-input" name="message" rows="1" placeholder="想说什么都可以…" autocomplete="off"></textarea>
+        <button id="send-btn" class="send-btn" type="submit" aria-label="发送消息" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21.5 3.5 10.8 14.2"/>
+            <path d="M21.5 3.5 14.8 21l-4-6.8-6.8-4 17.5-6.7Z"/>
+          </svg>
+        </button>
+      </form>
+      <p class="hint">Enter 发送 · Shift + Enter 换行 · 回答由 AI 生成，请自行判断</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

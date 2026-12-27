@@ -1,0 +1,29 @@
+{
+  "current_session": "2026-12-23-16-44-56",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你好"
+    },
+    {
+      "role": "assistant",
+      "content": "你好！我们来玩猜字谜吧～  \n听好啦：“一口咬掉牛尾巴”（打一字）。猜猜看是什么字？"
+    },
+    {
+      "role": "user",
+      "content": "提示一下"
+    },
+    {
+      "role": "assistant",
+      "content": "提示：这题要把“牛”字的尾巴去掉，再和一“口”组合起来。再想想看～"
+    },
+    {
+      "role": "user",
+      "content": "告"
+    },
+    {
+      "role": "assistant",
+      "content": "太棒了！就是“告”字！要不要再来一题？"
+    }
+  ]
+}
