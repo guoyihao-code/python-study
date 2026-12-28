@@ -10,7 +10,7 @@ from pydantic import BaseModel
 from openai import OpenAI
 
 client = OpenAI(
-    api_key="sk-165f828fab3c4a0ea80a9f449f8f6226",
+    api_key=os.environ.get("DEEPSEEK_API_KEY"),
     base_url="https://api.deepseek.com",
 )
 
